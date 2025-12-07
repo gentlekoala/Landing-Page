@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Landing Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('https://assets.nflxext.com/ffe/siteui/vlv3/8d682d16-05a1-4a2f-a3f0-fdcd5f7c1705/328a3150-04fe-40b3-9424-027a4fd49c43/IN-en-20230925-popsignuptwoweeks-perspective_alpha_website_small.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            max-width: 800px;
+        }
+
+        .hero h3 {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-top: -10px;
+        }
+
+        .hero button {
+            background-color: red;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            font-size: 1.2rem;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .features {
+            padding: 50px 20px;
+        }
+
+        .feature-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .feature-text {
+            max-width: 500px;
+        }
+
+        .feature-text h2 {
+            font-size: 2rem;
+        }
+
+        .feature-text p {
+            font-size: 1.2rem;
+        }
+
+        .feature-img img {
+            width: 350px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Unlimited movies, TV shows and more.</h1>
+        <h3>Watch anywhere. Cancel anytime.</h3>
+        <button>Get Started</button>
+    </div>
+
+    <!-- FEATURES SECTION -->
+    <div class="features">
+
+        <div class="feature-box">
+            <div class="feature-text">
+                <h2>Enjoy on your TV</h2>
+                <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV and more.</p>
+            </div>
+            <div class="feature-img">
+                <img src="https://i.imgur.com/e1hLQ2O.png">
+            </div>
+        </div>
+
+        <div class="feature-box">
+            <div class="feature-img">
+                <img src="https://i.imgur.com/NmbxlX2.png">
+            </div>
+            <div class="feature-text">
+                <h2>Download your shows</h2>
+                <p>Save your favourites and watch offline anytime.</p>
+            </div>
+        </div>
+
+        <div class="feature-box">
+            <div class="feature-text">
+                <h2>Watch everywhere</h2>
+                <p>Stream unlimited entertainment on your phone, tablet, laptop and TV.</p>
+            </div>
+            <div class="feature-img">
+                <img src="https://i.imgur.com/c2iLJ73.png">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        Inspired by Netflix
+    </footer>
+
+</body>
+</html>
